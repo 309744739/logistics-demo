@@ -1,5 +1,10 @@
 # 跨境物流管理系统
 
+## 在线演示部署
+
+支持 [Render 免费部署](https://dashboard.render.com/select-repo?type=blueprint)，选择本仓库即可读取 `render.yaml`。详细步骤、登录账号及免费服务限制见 [部署说明](docs/RENDER_DEPLOY.md)。
+
+
 系统仅保留湖蓝界面，访问 `http://127.0.0.1:8010/`。暖橙版入口、专用样式及页面元素已删除，历史带design参数的链接统一显示湖蓝界面。历史版本归档见 [版本留存说明](versions/README.md)。
 
 独立的中文内部物流工作台：React / TypeScript / Ant Design 前端，FastAPI / SQLAlchemy 后端。正式部署使用 PostgreSQL，本机演示使用独立的 `crossborder.db`。不读取或迁移上级目录旧系统数据库。

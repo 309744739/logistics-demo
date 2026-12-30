@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: logistics-demo
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: CROSSBORDER_DEMO
+        value: "1"
+      - key: CROSSBORDER_DATABASE_URL
+        value: sqlite:////tmp/crossborder-demo.db
+      - key: CROSSBORDER_ADMIN_PASSWORD
+        generateValue: true
+      - key: PORT
+        value: "10000"
