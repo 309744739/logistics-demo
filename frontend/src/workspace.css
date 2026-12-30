@@ -1,0 +1,45 @@
+.login-page {
+  position: relative;
+}
+
+.overdue-count {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 0 12px;
+  font-size: 12px;
+  color: inherit;
+  border-bottom: 1px solid var(--line, #e5e9ec);
+}
+
+.order-transport {
+  min-width: 0;
+}
+.order-waybill .ant-card-head-wrapper {
+  align-items: flex-start;
+  gap: 12px;
+}
+.order-waybill .ant-card-head-title {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.order-waybill .track-content p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.page-head > div:first-child,
+.detail-grid > * {
+  min-width: 0;
+}
+.page-head h1,
+.page-head p {
+  overflow-wrap: anywhere;
+}
+
+/* Desktop workspace: retain full navigation and columns on narrow screens. */
+html,
+body,
+#root {
+  min-width: 1200px;
+}
