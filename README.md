@@ -1,5 +1,10 @@
 # 跨境物流管理系统
 
+## 云端手动上线
+
+正式访问：https://47.111.1.205/logistics/ 。修改代码后，在 Actions 中运行“手动上线跨境物流”，分支选 main，确认字段输入 deploy。普通提交不会上线，云端数据保留。详见 [手动上线说明](deploy/README.md)。
+
+
 ## 在线演示部署
 
 支持 [Render 免费部署](https://dashboard.render.com/select-repo?type=blueprint)，选择本仓库即可读取 `render.yaml`。详细步骤、登录账号及免费服务限制见 [部署说明](docs/RENDER_DEPLOY.md)。

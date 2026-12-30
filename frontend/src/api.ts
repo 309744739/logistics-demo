@@ -3,7 +3,7 @@ export function token() {
   return sessionStorage.getItem("crossborder_token") || "";
 }
 export async function api(path: string, method = "GET", data?: unknown) {
-  const r = await fetch("/api" + path, {
+  const r = await fetch(import.meta.env.BASE_URL + "api" + path, {
     method,
     headers: {
       Authorization: "Bearer " + token(),
@@ -41,7 +41,7 @@ export async function api(path: string, method = "GET", data?: unknown) {
   return body;
 }
 export async function download(path: string, name: string) {
-  const r = await fetch("/api" + path, {
+  const r = await fetch(import.meta.env.BASE_URL + "api" + path, {
     headers: { Authorization: "Bearer " + token() },
   });
   if (!r.ok) throw new Error("下载失败，请检查登录状态与权限");
